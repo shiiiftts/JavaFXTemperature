@@ -1,0 +1,25 @@
+.root {
+    -fx-font-family: "Microsoft JhengHei", "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #f4f7f9;
+}
+#titleLabel {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e88e5;
+}
+.button {
+    -fx-background-color: #4caf50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #66bb6a;
+}
+#resultLabel {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e88e5;
+}
